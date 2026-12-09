@@ -1,0 +1,15 @@
+Dioke-XRD 1.0.0
+Copyright (C) 2026 Zhouyiyang - additions and modifications.
+
+Based on Dioptas 0.5.4. Principal author: Clemens Prescher.
+Copyright (C) 2014-2019 GSECARS, University of Chicago, USA
+Copyright (C) 2015-2018 Institute for Geology and Mineralogy, University of Cologne, Germany
+Copyright (C) 2019-2020 DESY, Hamburg, Germany
+
+This independent derivative retains the existing GNU General Public License,
+version 3 or (at your option) any later version. See license.txt.
+The Zhouyiyang notice applies to additions and modifications and does not
+replace the upstream notices. Source code is included in the source archive.
+The atom mark is a vector reconstruction of the reference supplied by the user.
+
+Modified version date: 2026-12-09.

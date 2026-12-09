@@ -1,6 +1,3 @@
-# Dioke-XRD
-An enhanced X-ray diffraction data processing and analysis software based on Dioptas.
-[README.md](https://github.com/user-attachments/files/36084653/README.md)
 <h1 align="center">Dioke-XRD</h1>
 
 <h3 align="center">面向高压实验与旋转采集序列的 XRD 批处理工具</h3>
