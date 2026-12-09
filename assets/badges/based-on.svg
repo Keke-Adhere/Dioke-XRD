@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="24" viewBox="0 0 176 24" role="img" aria-label="Based on: Dioptas 0.5.4">
+<title>Based on: Dioptas 0.5.4</title>
+<defs><clipPath id="round"><rect width="176" height="24" rx="4"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="176" height="24" fill="#555"/><rect x="74" width="102" height="24" fill="#7055ad"/></g>
+<g fill="#fff" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11">
+<text x="37.0" y="16">Based on</text><text x="125.0" y="16">Dioptas 0.5.4</text>
+</g></svg>
