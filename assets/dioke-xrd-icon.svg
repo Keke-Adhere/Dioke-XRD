@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Dioke-XRD atom mark</title><desc id="desc">Editable vector reconstruction of the user supplied concentric atom symbol.</desc>
+<rect x="1" y="1" width="118" height="118" rx="25" fill="#172f46"/>
+<g fill="none" stroke="#79c5e8" stroke-width="1.8" stroke-linecap="round">
+ <circle cx="60" cy="60" r="42"/>
+ <path d="M 38 41 A 29 29 0 0 1 88 61 M 86 72 A 29 29 0 0 1 41 81 M 34 72 A 29 29 0 0 1 33 50"/>
+ <circle cx="60" cy="60" r="15"/>
+</g>
+<g fill="#def3ff">
+ <circle cx="20.4" cy="73.8" r="4.2"/>
+ <circle cx="32.6" cy="50.5" r="4.1"/>
+ <circle cx="62.5" cy="44.9" r="4.0"/>
+ <circle cx="82.2" cy="39.1" r="4.3"/>
+ <circle cx="94.2" cy="72.2" r="4.2"/>
+ <circle cx="77.4" cy="94.7" r="4.2"/>
+ <circle cx="60" cy="60" r="4.7"/>
+</g>
+</svg>

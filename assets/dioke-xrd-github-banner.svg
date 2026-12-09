@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">Dioke-XRD</title><desc id="desc">Batch processing for high-pressure experiments and XRD rotation series. Version 1.0.0 by Zhouyiyang, based on Dioptas 0.5.4.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e2d"/><stop offset="1" stop-color="#193b53"/></linearGradient></defs>
+<rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+<g opacity="0.13" stroke="#79c5e8" stroke-width="1.5" fill="none"><circle cx="1480" cy="260" r="320"/><circle cx="1480" cy="260" r="220"/><circle cx="1480" cy="260" r="120"/></g>
+<g transform="translate(112 116) scale(2.4)"><rect x="1" y="1" width="118" height="118" rx="25" fill="#172f46"/>
+<g fill="none" stroke="#79c5e8" stroke-width="1.8" stroke-linecap="round">
+ <circle cx="60" cy="60" r="42"/>
+ <path d="M 38 41 A 29 29 0 0 1 88 61 M 86 72 A 29 29 0 0 1 41 81 M 34 72 A 29 29 0 0 1 33 50"/>
+ <circle cx="60" cy="60" r="15"/>
+</g>
+<g fill="#def3ff">
+ <circle cx="20.4" cy="73.8" r="4.2"/>
+ <circle cx="32.6" cy="50.5" r="4.1"/>
+ <circle cx="62.5" cy="44.9" r="4.0"/>
+ <circle cx="82.2" cy="39.1" r="4.3"/>
+ <circle cx="94.2" cy="72.2" r="4.2"/>
+ <circle cx="77.4" cy="94.7" r="4.2"/>
+ <circle cx="60" cy="60" r="4.7"/>
+</g></g>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="480" y="242" fill="#f0f8ff" font-size="96" font-weight="600" letter-spacing="-2">Dioke-XRD</text>
+<text x="486" y="310" fill="#96cee9" font-size="30">Batch processing for XRD rotation series</text>
+<text x="486" y="378" fill="#8faabc" font-size="23">1.0.0 · Zhouyiyang · Based on Dioptas 0.5.4</text>
+</g>
+</svg>
