@@ -30,6 +30,12 @@ Dioke-XRD 基于 **Dioptas 0.5.4** 开发，保留其标定、掩膜和单图积
 
 它主要服务于这样的场景：在一个压力点或其他实验状态下，通过旋转采集获得多张二维衍射图像，需要使用同一套标定与固定掩膜，集中比较积分谱线，再筛选感兴趣的图像进行分析。软件处理已经采集的文件，采集与转台控制由实验系统完成。
 
+## 下载与源码
+
+- [Windows 64 位便携版与发布文件](https://github.com/Keke-Adhere/Dioke-XRD/releases/latest)
+- [完整源码压缩包](Dioke-XRD_1.0.0_source.zip)
+- [从源码运行、测试与打包](DEVELOPMENT.md)
+
 ## 核心亮点
 
 本项目的核心贡献是**面向多图、多谱线数据的批处理工作流与交互整合**。
@@ -186,9 +192,13 @@ state_A/
 
 这些是软件功能与合成数据检查。实际实验数据的标定质量、背底处理、峰形选择及物理解释仍需使用者核对。
 
+## 源码与构建
+
+完整应用源码、资源、构建脚本和回归测试包含在 [Dioke-XRD_1.0.0_source.zip](Dioke-XRD_1.0.0_source.zip) 中。解压后，应用目录为 `Dioptas_1.0.0_source/`，回归测试目录为 `tests/`。运行、测试和打包方法见 [DEVELOPMENT.md](DEVELOPMENT.md)，第三方许可材料见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
 ## 来源与许可证
 
-Dioke-XRD 是基于 [Dioptas 0.5.4](https://github.com/Dioptas/Dioptas/tree/0.5.4) 的独立衍生版本，1.0.0 为本项目版本号。原版标定、积分等基础功能及其贡献归属于 Dioptas 原项目，主要作者为 **Clemens Prescher**。
+Dioke-XRD 是基于 [Dioptas 0.5.4](https://github.com/Dioptas/Dioptas) 的独立衍生版本，1.0.0 为本项目版本号。原版标定、积分等基础功能及其贡献归属于 Dioptas 原项目，主要作者为 **Clemens Prescher**。
 
 **Copyright © 2026 Zhouyiyang — additions and modifications.**
 
