@@ -1,4 +1,4 @@
-Dioke-XRD 1.0.0
+Dioke-XRD 1.1.0
 Copyright (C) 2026 Zhouyiyang - additions and modifications.
 
 Based on Dioptas 0.5.4. Principal author: Clemens Prescher.

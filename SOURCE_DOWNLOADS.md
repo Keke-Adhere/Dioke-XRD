@@ -1,9 +1,11 @@
 # Dependency source downloads
 
-The application source corresponding to Dioke-XRD 1.0.0 is supplied alongside
-the Windows package as Dioke-XRD_1.0.0_source.zip. Build instructions are inside
-that archive and in DEVELOPMENT.md. Dependency copyrights and full notices are
-in THIRD_PARTY_NOTICES.md and THIRD_PARTY_LICENSES.txt.
+The current local application is Dioke-XRD 1.1.0. The matching working
+source is in z_过程文件/Dioke-XRD_1.1.0_source. Final source and runtime
+archives have not been prepared for this iteration and are not uploaded.
+Historical 1.1.0 archives remain unchanged and do not represent this build.
+Dependency copyrights and full notices are in THIRD_PARTY_NOTICES.md and
+THIRD_PARTY_LICENSES.txt.
 
 PyQt5 5.15.9 source is also supplied locally in third_party_sources/.
 Official source release: https://pypi.org/project/PyQt5/5.15.9/#files
@@ -18,7 +20,7 @@ modified libraries. Keep the library layout and a recoverable copy when doing
 so. The LGPL and the third-party notices supplied with the libraries apply.
 
 Additional exact dependency versions are recorded in
-Dioptas_1.0.0_source/requirements-build.txt within the application source archive.
+Dioke-XRD_1.1.0_source/requirements-build.txt in the current local workspace.
 Versioned source files are available from each package's PyPI release page,
 https://pypi.org/project/<package>/<version>/#files, or its listed upstream.
 The environment inventory includes build-only and test-only tools.
