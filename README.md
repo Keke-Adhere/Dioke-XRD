@@ -13,6 +13,18 @@
   <a href="#use-cases">四、适用场景</a>
 </p>
 
+1. **改善基础操作**：修复原有流程中的问题，优化掩膜编辑、反选和点选操作，并提供中文界面。
+2. **集中处理已知目标**：对已经选定的图像或信号组，批量完成积分、减背底、峰拟合、比较和结果保存。
+3. **自动寻找并追踪信号**：在指定区域筛选信号，跨图像建立候选关联，经过逐层筛选后完成追踪组的区域积分与拟合。
+4. **面向连续及成组采谱**：主要服务于 rocking 扫描，以及同一压力点、温度点等条件下大量图像的集中处理；普通用户也可继续使用基础单图流程。
+
+<p>
+  <img src="assets/badges/platform.svg" alt="Windows 64-bit">
+  <img src="assets/badges/interface.svg" alt="中文界面">
+  <img src="assets/badges/license.svg" alt="GPL-3.0-or-later">
+  <img src="assets/badges/based-on.svg" alt="Based on Dioptas 0.5.4">
+</p>
+
 <a id="features"></a>
 <a id="basics"></a>
 
@@ -77,7 +89,7 @@
 
 <a id="use-cases"></a>
 
-## 四、适用场景
+## 四、适用场景与流程选择
 
 | 数据或任务 | 推荐的使用方式 |
 | --- | --- |
@@ -92,18 +104,11 @@
 
 ## 下载与启动
 
-<p>
-  <img src="assets/badges/platform.svg" alt="Windows 64-bit">
-  <img src="assets/badges/interface.svg" alt="中文界面">
-  <img src="assets/badges/license.svg" alt="GPL-3.0-or-later">
-  <img src="assets/badges/based-on.svg" alt="Based on Dioptas 0.5.4">
-</p>
-
-从[公开发行页](https://github.com/Keke-Adhere/Dioke-XRD/releases)获取 Windows 便携包、同版本对应源码和 SHA256 校验文件。
+从 [v1.1.1 发布页](https://github.com/Keke-Adhere/Dioke-XRD/releases/tag/v1.1.1) 获取 [Windows 便携包](https://github.com/Keke-Adhere/Dioke-XRD/releases/download/v1.1.1/Dioke-XRD_1.1.1.zip)、[完整对应源码](https://github.com/Keke-Adhere/Dioke-XRD/releases/download/v1.1.1/Dioke-XRD_1.1.1_source.zip)和 [SHA256 校验文件](https://github.com/Keke-Adhere/Dioke-XRD/releases/download/v1.1.1/Dioke-XRD_1.1.1_SHA256.txt)。
 
 解压完整目录后启动 EXE，无需另装 Python；保留 `_internal` 等配套文件。源码运行及构建方法见[开发说明](DEVELOPMENT.md)。
 
-本文对应 **1.1.1 本地修订稿（2026-12-15）**，正在准备发布；下载时以发行页已经提供的版本和附件为准。
+本文对应 **Dioke-XRD 1.1.1（2026-12-15）**。详细变化见[更新记录](CHANGELOG.md)。
 
 <a id="quick-start"></a>
 
@@ -131,7 +136,7 @@
 
 ## 版本、验证与反馈
 
-功能变化及修复见[更新记录](CHANGELOG.md)。本地 1.1.1 修订通过 444 项源码测试及同一 EXE 的七轮检查，包括三种显示缩放、真实保存关闭和 320 幅模拟图像积分／302 条曲线拟合；压缩包另经解压启动核验。
+功能变化及修复见[更新记录](CHANGELOG.md)。本版通过 444 项源码测试及同一 EXE 的七轮检查，包括三种显示缩放、真实保存关闭和 320 幅模拟图像积分／302 条曲线拟合；压缩包另经解压启动核验。
 
 检查范围与已知限制见[验证记录](VERIFICATION.md)和[开发说明](DEVELOPMENT.md)。这些检查使用模拟数据，实际分析仍需核对标定、阈值、峰形和实验条件。反馈时请提供版本、操作步骤及可公开的最小复现数据。
 

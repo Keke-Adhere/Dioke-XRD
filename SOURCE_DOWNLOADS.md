@@ -1,6 +1,6 @@
 # Dependency source downloads
 
-This local candidate is Dioke-XRD 1.1.1. Its complete corresponding application source, build scripts and regression tests are supplied in `Dioke-XRD_1.1.1_source.zip`. The local candidate has not been uploaded. Published 1.1.0 archives remain unchanged and do not represent this build.
+This release is Dioke-XRD 1.1.1. Its complete corresponding application source, build scripts and regression tests are supplied in `Dioke-XRD_1.1.1_source.zip`. Download the matching archive from https://github.com/Keke-Adhere/Dioke-XRD/releases/tag/v1.1.1. Published 1.1.0 archives remain unchanged and do not represent this build.
 
 Dependency copyrights and notices remain in THIRD_PARTY_NOTICES.md and THIRD_PARTY_LICENSES.txt. PyQt5 5.15.9 source is supplied in third_party_sources/; its official source release is https://pypi.org/project/PyQt5/5.15.9/#files.
 

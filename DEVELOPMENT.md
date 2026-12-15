@@ -1,6 +1,6 @@
 # 从源码运行、测试与构建
 
-本地候选为 Dioke-XRD 1.1.1，基于 Dioptas 0.5.4。完整对应源码保存在 `Dioke-XRD_1.1.1_source.zip`，尚未上传。解压后根目录包含 `Dioke-XRD_1.1.1_source`、`tests_1.1.1` 及校验清单。以下命令在解压根目录执行；验证环境为 Windows x64、Python 3.10.4。
+本版为 Dioke-XRD 1.1.1，基于 Dioptas 0.5.4。完整对应源码、构建脚本和回归测试由发布页的 `Dioke-XRD_1.1.1_source.zip` 提供。解压后根目录包含 `Dioke-XRD_1.1.1_source`、`tests_1.1.1` 及校验清单。以下命令在解压根目录执行；验证环境为 Windows x64、Python 3.10.4。
 
 ```powershell
 py -3.10 -m venv .venv
